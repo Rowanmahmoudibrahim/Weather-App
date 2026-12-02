@@ -37,13 +37,13 @@ API Provider: [Open-Meteo](https://open-meteo.com/)
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/Rowanmahmoudibrahim/Weather-App.git
 ```
 
 ### 2. Navigate to the project folder
 
 ```bash
-cd Weather_App
+cd Weather-App
 ```
 
 ### 3. Install dependencies
