@@ -1,16 +1,89 @@
-# React + Vite
+# 🌤️ Weather App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive Weather Application built with React that allows users to search for cities around the world and check real-time weather information.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- 🔍 Search for cities worldwide.
+- 🌡️ Display current temperature.
+- 💧 Show humidity percentage.
+- 💨 Display wind speed.
+- 🌤️ Weather conditions with dynamic emojis.
+- ⭐ Add and remove favorite cities.
+- 💾 Save favorite cities using Local Storage.
+- 🌙 Light and Dark mode.
+- 📱 Fully responsive design.
 
-## React Compiler
+## 🛠️ Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- JavaScript (ES6+)
+- Vite
+- Tailwind CSS
+- Zustand
+- Context API
+- Open-Meteo API
+- Local Storage
 
-## Expanding the ESLint configuration
+## 🌐 APIs
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Geocoding API:** Used to search for cities and retrieve their coordinates.
+- **Weather API:** Used to retrieve current weather information.
+
+API Provider: [Open-Meteo](https://open-meteo.com/)
+
+## 🚀 Getting Started
+
+### 1. Clone the repository
+
+```bash
+git clone YOUR_REPOSITORY_URL
+```
+
+### 2. Navigate to the project folder
+
+```bash
+cd Weather_App
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Set up environment variables
+
+Create a `.env` file in the root directory and add:
+
+```env
+VITE_GEO_URL=https://geocoding-api.open-meteo.com/v1
+VITE_WEATHER_URL=https://api.open-meteo.com/v1
+```
+
+### 5. Run the development server
+
+```bash
+npm run dev
+```
+
+## 📁 Project Structure
+
+```text
+src/
+├── assets/
+├── context/
+│   └── ThemeContext.jsx
+├── store/
+│   └── useFavoritesStore.js
+├── App.jsx
+├── App.css
+├── index.css
+└── main.jsx
+```
+
+## 👩‍💻 Author
+
+**Rowan Mahmoud Ibrahim**
+
+GitHub: [Rowanmahmoudibrahim](https://github.com/Rowanmahmoudibrahim)
